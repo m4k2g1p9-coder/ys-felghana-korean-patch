@@ -2,9 +2,16 @@
 
 Steam판 **Ys: The Oath in Felghana** 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역과 한글 글꼴을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/download/v1.50/Ys-Felghana-Korean-Patch-v1.50.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/tag/v1.50)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/download/v1.60/Ys-Felghana-Korean-Patch-v1.60.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/tag/v1.60)
 
-새 판(v1.50)은 게임 폴더를 확인하고 고를 수 있는 설치 창이 추가되었습니다. 번역과 패치 데이터는 v1.4와 같으며, 버전 표기를 v0.00 형식으로 바꿨습니다. v1.4를 이미 설치했다면 다시 설치하지 않아도 됩니다.
+v1.60에서 바뀐 점:
+
+- 난이도·레벨 업·상태 이상·화면 안내처럼 작은 글꼴로 나오던 문구(78개)가 깨지지 않고 한글로 나옵니다.
+- 게임 설정 창(config.exe)의 글을 한글로 바꿨습니다.
+- 남아 있던 이야기 글 등 그림 7장을 한글로 바꿨습니다.
+- 번역 전수검사에서 찾은 대사·이름·그림 속 이름을 고쳤습니다.
+
+이전 판을 지우지 않고 그 위에 바로 설치하면 됩니다. 제거하면 한글패치를 설치하기 전의 원본으로 돌아갑니다. 새로 바꾼 그림과 문구를 게임의 모든 화면에서 확인하지는 못했습니다. 이상한 글자나 자국이 보이면 화면과 함께 알려 주세요.
 
 ![타이틀 화면](images/felghana_title.jpg)
 ![대사 화면](images/felghana_dialog1.jpg)
