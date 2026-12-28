@@ -2,7 +2,11 @@
 
 Steam판 **Ys: The Oath in Felghana** 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역과 한글 글꼴을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/download/v1.60/Ys-Felghana-Korean-Patch-v1.60.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/tag/v1.60)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/download/v1.70/Ys-Felghana-Korean-Patch-v1.70.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-felghana-korean-patch/releases/tag/v1.70)
+
+v1.70에서 바뀐 점:
+
+- 게임 폴더 경로에 한글·일본어 등이 들어 있거나 경로가 아주 길면 한글 대신 한자가 나와 중국어처럼 보이던 문제를 고쳤습니다. DX9판도 함께 고쳤습니다.
 
 v1.60에서 바뀐 점:
 
